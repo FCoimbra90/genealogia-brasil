@@ -112,6 +112,15 @@ Testado em 27/12/2026: [imptrck](https://github.com/imptrck) leu batismos e casa
 
 O índice foi testado em 28/12/2026 em uma freguesia do distrito de Setúbal: três batismos e três casamentos achados por ele e lidos na imagem. Dica de [henriquedpl](https://github.com/henriquedpl), no [PR 88](https://github.com/jotage0410/genealogia-brasil/pull/88).
 
+**Distritos de Viseu, Braga e Vila Real:** o caminho do tombo.pt também funcionou em 28 e 29/12/2026, sem login, em Carregal do Sal e Cinfães (Viseu), Esposende (Braga) e Vila Pouca de Aguiar (Vila Real). Lemos batismos e casamentos dos séculos 18 e 19 na imagem. Três coisas ajudam:
+- **O assento de batismo pode trazer os quatro avós, com o lugar de cada um.** Um papel só sobe duas gerações. Se o casamento dos pais não aparece, leia o batismo de um irmão.
+- **A busca do Digitarq volta vazia?** Escreva o endereço à mão: `https://digitarq.arquivos.pt/?query=TERMOS&isAdvancedSearch=false`, com o nome e o concelho no lugar de TERMOS.
+- **Criança com o mesmo nome de um irmão mais velho:** o primeiro pode ter morrido. Olhe a margem, onde o padre escrevia "morreu", e siga folheando.
+
+Exemplo inventado: Bento Jatobá, batizado em 1790, tem "morreu" na margem. O antepassado é o irmão de mesmo nome, batizado em 1794.
+
+*Engana* porque uma imagem pode não carregar, e o registro estar nela: anote as que falharam e volte outro dia.
+
 ### Portugal: o livro de batismo tem anos quase vazios
 Serve quando a pessoa não está no livro da freguesia, e o padre deixou anos sem escrever.
 
