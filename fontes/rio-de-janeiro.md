@@ -30,6 +30,18 @@ Exemplo inventado: `"Jatobá Curió"` com o lugar traz um inventário de 1937 co
 
 *Engana* porque a leitura automática erra muito em letra à mão, e nem todo livro da comarca foi fotografado. Testado em 28/12/2026: um sobrenome raro trouxe 22 resultados em cinco coleções, todos da comarca, e um inventário com dez herdeiros. Dica de [FellipeMAF](https://github.com/FellipeMAF), na issue [195](https://github.com/jotage0410/genealogia-brasil/issues/195).
 
+### Cidade do Rio: índices de casamento por paróquia
+Serve para achar um casamento de igreja na capital quando a busca por nome dá zero. São índices de um livro inteiro ou de muitos anos seguidos, por paróquia, entre as imagens do FamilySearch.
+
+1. Abra qualquer livro de casamentos de uma igreja do Rio em Imagens, com conta grátis.
+2. No visualizador, clique no **nome da cidade**, no alto. Ele leva à lista de paróquias e livros.
+3. Entre na paróquia e procure o índice. Vimos: Sant'Ana (1850 a 1905), Sacramento (1851 a 1899, datilografado), São José (1751 a 1933), Santo Antônio (1855 a 1937), São Francisco Xavier (1765 a 1932), São Cristóvão (1858 a 1922), São Joaquim (1866 a 1927) e Lagoa (1809 a 1925). Em Santa Rita não achamos.
+4. Anote livro e folha e abra o livro. **Está com cadeado?** O índice ainda serve: com livro e folha, peça a certidão à Cúria.
+
+Exemplo inventado: Bento Jatobá e Rita Curió casaram por volta de 1890, ninguém sabe em que igreja. O índice de São Cristóvão diz "livro 5, folha 40".
+
+*Engana* porque a paróquia do casamento costuma ser a da noiva, e pode não ser a do batismo dos filhos: passe por todas. Testado em 29/12/2026: um casamento procurado apareceu num desses índices, com livro e folha. O livro estava fechado, e o pedido à Cúria ainda não foi feito.
+
 ### Niterói: índices de óbitos por livro, de 1930 a 1946
 Serve para achar um óbito que a busca por nome não traz, sem folhear o livro inteiro. São índices à mão de um dos cartórios de Niterói, de março de 1930 a outubro de 1946, com falha em 1945.
 
